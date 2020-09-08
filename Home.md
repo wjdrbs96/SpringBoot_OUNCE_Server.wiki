@@ -13,3 +13,4 @@
 ### ✔프로필
 
 * [[POST] 프로필 등록](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EB%93%B1%EB%A1%9D)
+* [[GET] 프로필 개수제한]()
