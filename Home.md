@@ -17,3 +17,9 @@
 * [[POST] 프로플 수정](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%88%98%EC%A0%95)
 * [[GET] 프로필 개수제한](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EA%B0%9C%EC%88%98-%EC%A0%9C%ED%95%9C)
 * [[GET] 프로필 전환](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%ED%94%84%EB%A1%9C%ED%95%84-%EC%A0%84%ED%99%98)
+
+<br>
+
+✔나의 프로필
+
+* [[GET] 메인 홈 나의 프로필]()
