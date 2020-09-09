@@ -22,4 +22,4 @@
 
 ### ✔나의 프로필
 
-* [[GET] 메인 홈 나의 프로필]()
+* [[GET] 메인 홈 나의 프로필](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%EB%A9%94%EC%9D%B8-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)
