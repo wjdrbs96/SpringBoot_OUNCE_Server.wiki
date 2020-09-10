@@ -29,3 +29,4 @@
 ### 리뷰
 
 * [[GET] 리뷰 전체보기](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EC%A0%84%EC%B2%B4%EB%B3%B4%EA%B8%B0)
+* [[POST] 리뷰 작성하기]()
