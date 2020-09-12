@@ -30,4 +30,4 @@
 
 * [[GET] 리뷰 전체보기](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EC%A0%84%EC%B2%B4%EB%B3%B4%EA%B8%B0)
 * [[POST] 리뷰 작성하기](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EC%9E%91%EC%84%B1%ED%95%98%EA%B8%B0)
-* [[DELETE] 리뷰 삭제하기]()
+* [[DELETE] 리뷰 삭제하기](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%EB%A6%AC%EB%B7%B0-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)
