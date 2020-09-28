@@ -21,10 +21,17 @@
 
 <br>
 
+✔ 팔로우 목록
+
+* [[DELETE] 팔로우 취소]()
+
+<br>
+
 ### ✔검색
 
 * [[GET] 유저검색](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94%EC%9C%A0%EC%A0%80%EA%B2%80%EC%83%89)
 
+<br>
 
 ### ✔리뷰
 
