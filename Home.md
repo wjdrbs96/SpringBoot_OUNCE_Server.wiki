@@ -23,7 +23,7 @@
 
 ✔ 팔로우 목록
 
-* [[DELETE] 팔로우 취소]()
+* [[DELETE] 팔로우 취소](https://github.com/wjdrbs96/SpringBoot_OUNCE_Server/wiki/%E2%9C%94-%ED%8C%94%EB%A1%9C%EC%9A%B0-%EC%B7%A8%EC%86%8C)
 
 <br>
 
